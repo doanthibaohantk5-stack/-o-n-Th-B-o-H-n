@@ -1,0 +1,6 @@
+{
+  "name": "Flappy Skills",
+  "description": "Game Flappy Bird đồ họa cổ điển kết hợp học 25 bộ thủ tiếng Trung cá nhân và bảng xếp hạng người chơi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
